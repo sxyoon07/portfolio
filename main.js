@@ -1,7 +1,7 @@
 // =====================================================
 // 0. 설정값 (README에도 적어 주세요)
 // =====================================================
-const GITHUB_USERNAME = 'your-github-id'; // ← 본인 GitHub 아이디로 바꾸세요
+const GITHUB_USERNAME = 'sxyoon07'; // ← 본인 GitHub 아이디로 바꾸세요
 const NAV_SCROLL_OFFSET = 60;             // 스크롤 60px 이상이면 네비 배경 변경
 const SCROLL_TOP_OFFSET = 300;            // 스크롤 300px 이상이면 맨 위 버튼 표시
 const OBSERVER_THRESHOLD = 0.2;           // 요소가 20% 보이면 애니메이션 시작

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[이름]의 포트폴리오 웹사이트">
+  <title>[이름] | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#hero" class="logo">MyName</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+        <button type="button" class="hamburger" aria-label="메뉴 열기"
+                aria-controls="nav-menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero">
+      <h1>안녕하세요, 저는 [이름]입니다</h1>
+      <p>웹 개발을 배우며 하나씩 만들어 가고 있어요.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-outline">연락하기</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-content fade-in">
+        <img src="images/profile.jpg" alt="[이름]의 프로필 사진" class="profile-img">
+        <div class="about-text">
+          <p>안녕하세요! 저는 웹 개발을 배우고 있는 [이름]입니다.</p>
+          <p>좋아하는 것, 배우고 싶은 것, 목표를 자유롭게 적어 보세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list fade-in">
+        <li class="skill-card">HTML</li>
+        <li class="skill-card">CSS</li>
+        <li class="skill-card">JavaScript</li>
+        <li class="skill-card">Git</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-filters" id="project-filters"></div>
+      <div class="projects-wrapper" id="projects-content" aria-live="polite"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form fade-in" novalidate>
+        <div class="form-group">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" autocomplete="name"
+                 aria-describedby="name-error">
+          <p class="error-message" id="name-error" role="alert"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" autocomplete="email"
+                 aria-describedby="email-error">
+          <p class="error-message" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="5"
+                    aria-describedby="message-error"></textarea>
+          <p class="error-message" id="message-error" role="alert"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">보내기</button>
+        <p class="form-success" id="form-success" role="status" hidden>
+          ✅ 메시지가 전송되었어요! (연습용 폼이라 실제로 보내지는 않아요)
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 [이름]. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="https://github.com/내아이디" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/내아이디" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+  <button type="button" class="scroll-top" aria-label="맨 위로 이동">↑</button>
+</body>
+</html>
